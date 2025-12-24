@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        *
+        {
+            margin: 0px;
+        }
+        nav
+        {
+            background: linear-gradient(45deg, rgb(220, 220, 100), rgb(220, 183, 116));
+        }
+        #items-one
+        {
+            border: 2px solid rgb(240, 207, 146);
+            width: 250px;
+            height: 300px;
+        }
+        section
+        {
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+        img
+        {
+            height: 170px;
+            width: 250px;
+        }
+        #items-two
+        {
+            text-align: center;
+        }
+        button
+        {
+            border-radius: 10px;
+        }
+        button:hover
+        {
+            background-color: rgb(233, 199, 46);
+        }
+    </style>
+</head>
+<body>
+    <nav class="item">
+        <h2>Food for Swiggy</h2>
+    </nav>
+    <section>
+        <div id="items-one">
+            <div id="items-two">
+                <img src="https://i0.wp.com/foodntravel.in/wp-content/uploads/2023/05/Chennai-Biriyani-Center-in-Kochi-Part-1.jpg?fit=1280%2C720&ssl=1" alt="image not found">
+                <h2 >Chicken Biriyani</h2>
+                <h3 >&#8377 349.00</h3>
+                <h4 >⭐ 4.2</h4>
+                <button onclick="decqut()">-</button>
+                <span id="header">1</span>
+                <button onclick="incqut()">+</button>
+            </div>
+        </div>
+    </section>
+<script>
+    let quut = document.getElementById("header");
+    let qut = 0
+    function incqut()
+    {
+        qut++;
+        quut.textContent = qut;
+    }
+    function decqut()
+    {
+        if(qut>1)
+        {
+            qut--;
+            quut.textContent = qut;
+        }
+        else qut = 1
+    }
+</script>
+</body>
+</html>
